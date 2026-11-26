@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+langchain-text-splitters
+onnxruntime
+tokenizers
+huggingface_hub
+numpy
+groq
+python-dotenv

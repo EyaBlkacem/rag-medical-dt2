@@ -1,0 +1,16 @@
+# Environnement et secrets
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Index vectoriel (reconstruit par : python -m src.indexer)
+vector_store/
+
+# PDF originaux complets (seuls les extraits de data/raw font partie du corpus)
+data/originals/
+
+# Divers
+.DS_Store
