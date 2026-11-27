@@ -53,8 +53,6 @@ def cited_sources(answer: str, chunks: list[dict]) -> list[str]:
     for group in re.findall(r"[\[\u3010]([\d,;\s]+)[\]\u3011]", answer):
         numbers.update(int(n) for n in re.findall(r"\d+", group))
     cited = [chunks[n - 1]["citation"] for n in sorted(numbers) if 1 <= n <= len(chunks)]
-    if not cited:  # le LLM n'a pas cité : on affiche le contexte utilisé
-        cited = [c["citation"] for c in chunks]
     return list(dict.fromkeys(cited))
 
 
@@ -78,13 +76,19 @@ def generate_answer(question: str, k: int = config.TOP_K) -> dict:
     response = client.chat.completions.create(
         model=config.GROQ_MODEL,
         messages=build_prompt(question, chunks),
-        temperature=0,
+        temperature=config.LLM_TEMPERATURE,
     )
     answer = response.choices[0].message.content.strip()
 
     # Protection 2 : le LLM a lui-même constaté que le contexte ne suffit pas
     sufficient = not is_refusal(answer)
     sources = cited_sources(answer, chunks) if sufficient else []
+
+    if sufficient and not sources:
+        answer += (
+            "\n\nAttention : aucune référence explicite n'a été identifiée dans la réponse. "
+            "Vérifie les passages récupérés (mode diagnostic)."
+        )
 
     return {"answer": answer, "sources": sources, "chunks": chunks, "sufficient": sufficient}
 

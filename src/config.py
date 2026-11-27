@@ -28,7 +28,7 @@ MIN_SCORE = 0.35         # en dessous, la question est jugée hors corpus
 # --- LLM (Groq) ---
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 GROQ_MODEL = "openai/gpt-oss-120b"  # à vérifier dans la console Groq
-LLM_TEMPERATURE = 0.1
+LLM_TEMPERATURE = 0
 
 # --- Pages d'origine : décalage entre l'extrait et le document HAS complet ---
 PAGE_OFFSETS = {

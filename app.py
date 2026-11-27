@@ -52,7 +52,7 @@ with st.sidebar:
         st.session_state.history = []
         st.rerun()
 
-    st.caption("Corpus : 4 extraits de documents HAS (39 pages) sur le diabète de type 2.")
+        st.caption("Corpus : 5 extraits de 3 publications HAS (39 pages) sur le diabète de type 2.")
 
 # ---------- Page principale ----------
 st.title("🩺 Assistant documentaire : diabète de type 2")

@@ -6,13 +6,13 @@
 
 Chez les personnes âgées de plus de 75 ans, l’objectif glycémique d’HbA1c dépend de leur état de santé :
 
-* **Personnes dites « vigoureuses »** (bon état de santé, autonomes) : HbA1c ≤ 7 % [3]  
-* **Personnes dites « fragiles »** (état intermédiaire, risque de détérioration) : HbA1c ≤ 8 % [3]  
-* **Personnes dites « malades »** (dépendantes, polypathologie avancée) : HbA1c ≤ 9 % [3]  
+* **« Vigoureuses »** (bon état de santé, autonomes) : HbA1c ≤ 7 % [3]  
+* **« Fragiles »** (état intermédiaire, risque de détérioration) : HbA1c ≤ 8 % [3]  
+* **« Malades »** (dépendantes, polypathologie avancée) : HbA1c ≤ 9 % [3]  
 
-Ces valeurs sont rappelées des recommandations de 2013 et s’appliquent aux patients de plus de 75 ans selon la classification « vigoureuse », « fragile » ou « malade » décrite dans le texte [6].
+Ces valeurs sont un rappel des recommandations de 2013 pour les personnes âgées.
 
-**Sources affichées :** recommandations_annexe_objectifs.pdf (p. 42), recommandations_medicamenteux.pdf (p. 27)
+**Sources affichées :** recommandations_annexe_objectifs.pdf (p. 42)
 
 **Passages récupérés :**
 
@@ -33,12 +33,13 @@ Ces valeurs sont rappelées des recommandations de 2013 et s’appliquent aux pa
 
 **Réponse générée :**
 
-Le prédiabète est défini par une hyperglycémie qui n’atteint pas le seuil du diabète mais qui augmente le risque de progression vers le DT2.  
+Le prédiabète est défini comme une hyperglycémie qui n’atteint pas le seuil diagnostique du diabète mais qui augmente le risque de progression vers le diabète de type 2. En France, selon les critères de l’OMS (2006), les seuils diagnostiques sont :
 
-- **Hyperglycémie à jeun** : glycémie veineuse (plasma) comprise entre **1,10 g/L (6,1 mmol/L) et 1,25 g/L (6,9 mmol/L)** après un jeûne nocturne de 10 à 12 heures [1].  
-- **Intolérance au glucose** : glycémie veineuse mesurée **2 heures après une charge orale de 75 g de glucose** comprise entre **1,40 g/L (7,8 mmol/L) et 1,99 g/L (11,0 mmol/L)** [7].
+* **Hyperglycémie à jeun** : glycémie veineuse (sur plasma) comprise entre **1,10 g/L (6,1 mmol/L) et 1,25 g/L (6,9 mmol/L)** après un jeûne nocturne de 10 à 12 heures [1].
 
-Ces deux seuils constituent les critères diagnostiques du prédiabète selon les recommandations de l’OMS (2006).
+* **Intolérance au glucose (IGT)** : glycémie veineuse mesurée **2 heures après une charge orale de 75 g de glucose** comprise entre **1,40 g/L (7,8 mmol/L) et 1,99 g/L (11,0 mmol/L)** [7].
+
+Ces deux plages de valeurs correspondent aux critères diagnostiques du prédiabète.
 
 **Sources affichées :** guide_definitions_diagnostic.pdf (p. 9)
 
@@ -61,19 +62,17 @@ Ces deux seuils constituent les critères diagnostiques du prédiabète selon le
 
 **Réponse générée :**
 
-**Mesures non médicamenteuses à proposer en première intention**
+**Mesures non médicamenteuses à proposer en première intention**  
+- Mettre en place une prise en charge axée sur la modification du mode de vie : lutte contre la sédentarité, promotion de l’activité physique, amélioration de la qualité et de l’équilibre alimentaire, arrêt du tabac [6].  
+- Cette prise en charge doit être présentée dès la consultation d’annonce, dans le cadre d’une décision médicale partagée, après le bilan initial qui évalue la santé globale du patient [5].  
+- Les mesures non médicamenteuses sont maintenues tout au long de la prise en charge, même si un traitement médicamenteux est introduit ultérieurement [1].
 
-- Déployer une prise en charge non médicamenteuse axée sur la **modification du mode de vie** : lutte contre la sédentarité, promotion d’une activité physique régulière, amélioration de la qualité et de l’équilibre alimentaire, gestion du poids et arrêt du tabac ([6] p. 24).  
-- Organiser une **consultation d’annonce dédiée** après le bilan initial pour informer le patient, définir avec lui des objectifs réalistes et convenir d’un plan de changements de mode de vie ([5] p. 2).  
-- Ces mesures doivent être **maintenues tout au long de la prise en charge** et réévaluées régulièrement ([1] p. 29).  
+**Moment où l’on passe à un traitement médicamenteux**  
+- Le traitement médicamenteux est envisagé en **deuxième intention**, après que les mesures non médicamenteuses ont été instaurées, en tenant compte du statut cardiovasculaire et rénal du patient [3].  
+- La réévaluation du traitement (et donc la décision de passer à un médicament) doit être réalisée **au bout de 3 à 6 mois** [2][10], ou plus tôt en cas de signes cliniques d’hyperglycémie, d’effets indésirables (gastro‑intestinaux, hypoglycémie, prise de poids, etc.) ou de mauvaise observance [10].  
+- La décision doit également prendre en compte l’efficacité, la tolérance et les préférences du patient [1].  
 
-**Moment où l’on passe à un traitement médicamenteux**
-
-- Si, après une période d’observation de **3 à 6 mois** (ou plus tôt en cas de signes cliniques d’hyperglycémie, d’effets indésirables, de mauvaise observance, etc.), les objectifs glycémiques ne sont pas atteints, il faut envisager le recours à un traitement médicamenteux ([2] p. 19 ; [10] p. 19).  
-- Le traitement médicamenteux est alors proposé **en deuxième intention**, en tenant compte du **statut cardiovasculaire et rénal** du patient ainsi que de ses préférences, besoins et acceptabilité ([3] p. 29).  
-- Le passage au médicament doit être précédé d’une information claire du patient sur les avantages et inconvénients du traitement proposé ([10] p. 19).  
-
-En résumé, on débute toujours par des mesures de style de vie (activité physique, alimentation équilibrée, arrêt du tabac, etc.) après une consultation d’annonce, puis on introduit un traitement médicamenteux si, à l’issue d’une réévaluation à 3‑6 mois (ou plus tôt selon l’évolution clinique), les objectifs glycémiques restent non atteints.
+En résumé, on commence par des changements de mode de vie (activité physique, alimentation équilibrée, arrêt du tabac, etc.) et on ne propose un traitement médicamenteux qu’après une période d’observation de 3‑6 mois (ou plus tôt si l’évolution clinique l’exige), en réévaluant régulièrement les objectifs et les critères de tolérance et d’acceptabilité du patient.
 
 **Sources affichées :** guide_traitement.pdf (p. 29), recommandations_medicamenteux.pdf (p. 19), messages_cles.pdf (p. 2), guide_traitement.pdf (p. 24)
 
