@@ -24,8 +24,10 @@ def load_pdf_pages(pdf_path: Path) -> list[dict]:
 def remove_repeated_lines(pages: list[dict], min_ratio: float = 0.5) -> list[dict]:
     """Preprocessing : supprime les en-têtes et pieds de page.
 
-    Une ligne courte qui se répète sur au moins la moitié des pages d'un même
-    document (ex. « HAS • Stratégie thérapeutique ... • mai 2024 ») est retirée.
+    Une ligne qui se répète sur au moins la moitié des pages d'un même document
+    (ex. « HAS • Stratégie thérapeutique ... • mai 2024 ») est retirée. Les lignes
+    très courtes (grades « AE », « B », tirets...) sont conservées : ce sont des
+    éléments des tableaux de recommandations, pas des en-têtes.
     """
     if len(pages) < 3:
         return pages
@@ -36,7 +38,10 @@ def remove_repeated_lines(pages: list[dict], min_ratio: float = 0.5) -> list[dic
         counter.update(lines)
 
     threshold = max(3, int(len(pages) * min_ratio))
-    repeated = {line for line, n in counter.items() if n >= threshold and len(line) < 150}
+    repeated = {
+        line for line, n in counter.items()
+        if n >= threshold and 20 <= len(line) < 150
+    }
 
     for page in pages:
         kept = [line for line in page["text"].splitlines() if line.strip() not in repeated]
